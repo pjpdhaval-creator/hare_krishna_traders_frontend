@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #6d28d9;
+  --color-primary-dark: #4c1d95;
+  --color-secondary: #111827;
+  --color-accent: #f3f4f6;
+}
+
+:root {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-white text-secondary;
+}
+
+.btn-primary {
+  @apply bg-primary text-white px-6 py-2 rounded-lg font-semibold hover:bg-primary-dark transition-all duration-300 transform hover:scale-105;
+}
+
+.nav-link {
+  @apply text-gray-300 hover:text-white transition-colors duration-200 font-medium;
+}
+
+.card {
+  @apply bg-white rounded-xl shadow-lg border border-accent hover:shadow-2xl transition-all duration-300;
+}
